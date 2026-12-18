@@ -1,3 +1,5 @@
+#iex (irm aka.rastlabs.com/setup)
+
 Install-PackageProvider -Name NuGet -Force -Confirm:$false
 Install-Module -Name Microsoft.WinGet.Client -Force -Confirm:$false
 Repair-WinGetPackageManager -AllUsers -Force
